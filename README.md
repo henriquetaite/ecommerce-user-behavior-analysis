@@ -51,7 +51,7 @@ Each row represents a user interaction with a product.
 
 This page presents high-level KPIs and the main conversion funnel, providing a clear view of user progression across the purchasing journey.
 
-![Overview](images/overview.png)
+![Overview](Overview.png)
 
 ---
 
@@ -59,7 +59,7 @@ This page presents high-level KPIs and the main conversion funnel, providing a c
 
 This page explores user interaction patterns, focusing on how users engage with cart-related actions before completing a purchase.
 
-![Behavior](images/behavior.png)
+![Behavior](Behavior.png)
 
 ---
 
